@@ -8,14 +8,23 @@ const app = express();
 const PORT = process.env.PORT || 3001;
 
 // ── Database ──────────────────────────────────────────────────
-const pool = new Pool({ connectionString: process.env.DATABASE_URL });
+const pool = new Pool({
+  connectionString: process.env.DATABASE_URL,
+  ssl: { rejectUnauthorized: false }
+});
 pool.connect()
   .then(() => console.log('✅ Database connected'))
   .catch(err => console.error('❌ DB Error:', err.message));
 app.locals.db = pool;
 
 // ── Middleware ────────────────────────────────────────────────
-app.use(cors({ origin: process.env.CLIENT_URL || 'http://localhost:5173', credentials: true }));
+app.use(cors({
+  origin: [
+    'http://localhost:5173',
+    process.env.CLIENT_URL
+  ],
+  credentials: true
+}));
 app.use(express.json());
 
 // ── Auth middleware ───────────────────────────────────────────
