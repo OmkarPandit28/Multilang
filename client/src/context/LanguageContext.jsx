@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useState, useEffect, useCallback, useRef } from 'react'
+import { apiFetch } from '../api'
 
 export const LANGUAGES = [
   { code: 'en', label: 'English',    native: 'English',   flag: '🇺🇸' },
@@ -45,7 +46,7 @@ export function LanguageProvider({ children }) {
     ready.current = true
     const token = localStorage.getItem('token')
     if (token) {
-      fetch('/api/language/status', { headers: { Authorization: `Bearer ${token}` } })
+      apiFetch('/api/language/status', { headers: { Authorization: `Bearer ${token}` } })
         .then(r => r.json())
         .then(d => {
           if (d.success) {

@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../context/LanguageContext'
+import { apiFetch } from '../api'
 
 const typeColor = { remote: 'badge-blue', onsite: 'badge-green', hybrid: 'badge-purple' }
 
@@ -13,7 +14,7 @@ export default function Internships() {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    fetch('/api/internships')
+    apiFetch('/api/internships')
       .then(r => r.json())
       .then(d => { setAll(d.internships || []); setFiltered(d.internships || []); setLoading(false) })
       .catch(() => setLoading(false))

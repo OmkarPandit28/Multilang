@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { useLanguage } from '../context/LanguageContext'
 import { useAuth } from '../context/AuthContext'
 import { useToast } from '../components/Toast'
+import { apiFetch } from '../api'
 
 export default function Login() {
   const { t } = useLanguage()
@@ -18,7 +19,7 @@ export default function Login() {
     if (!form.email || !form.password) { setError(t('forms.required')); return }
     setLoading(true); setError('')
     try {
-      const r = await fetch('/api/auth/login', {
+      const r = await apiFetch('/api/auth/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(form)

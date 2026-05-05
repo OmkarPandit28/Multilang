@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { useLanguage } from '../context/LanguageContext'
 import { useAuth } from '../context/AuthContext'
 import { useToast } from '../components/Toast'
+import { apiFetch } from '../api'
 
 export default function Register() {
   const { t } = useLanguage()
@@ -19,7 +20,7 @@ export default function Register() {
     if (form.password.length < 6) { setError('Password must be at least 6 characters'); return }
     setLoading(true); setError('')
     try {
-      const r = await fetch('/api/auth/register', {
+      const r = await apiFetch('/api/auth/register', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(form)
@@ -52,17 +53,17 @@ export default function Register() {
           <form onSubmit={handleSubmit}>
             <div style={{ marginBottom: 16 }}>
               <label className="text-sm font-medium" style={{ display: 'block', marginBottom: 6 }}>{t('auth.name')}</label>
-              <input className="input" type="text" placeholder="John Doe"
+              <input className="input" type="text" placeholder=""
                 value={form.name} onChange={e => setForm(p => ({ ...p, name: e.target.value }))} />
             </div>
             <div style={{ marginBottom: 16 }}>
               <label className="text-sm font-medium" style={{ display: 'block', marginBottom: 6 }}>{t('auth.email')}</label>
-              <input className="input" type="email" placeholder="you@example.com"
+              <input className="input" type="email" placeholder=""
                 value={form.email} onChange={e => setForm(p => ({ ...p, email: e.target.value }))} />
             </div>
             <div style={{ marginBottom: 24 }}>
               <label className="text-sm font-medium" style={{ display: 'block', marginBottom: 6 }}>{t('auth.password')}</label>
-              <input className="input" type="password" placeholder="Min 6 characters"
+              <input className="input" type="password" placeholder=""
                 value={form.password} onChange={e => setForm(p => ({ ...p, password: e.target.value }))} />
             </div>
             <button type="submit" className="btn btn-primary btn-full" disabled={loading}>
