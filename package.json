@@ -1,0 +1,12 @@
+{
+  "name": "internhub",
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev": "npx concurrently \"cd server && npm run dev\" \"cd client && npm run dev\"",
+    "start": "npx concurrently \"cd server && node index.js\" \"cd client && npm run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

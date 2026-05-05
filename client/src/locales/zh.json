@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "home": "首页",
+    "internships": "实习",
+    "profile": "个人资料",
+    "login": "登录",
+    "register": "注册",
+    "logout": "退出登录",
+    "language": "语言"
+  },
+  "hero": {
+    "title": "找到您的完美实习机会",
+    "subtitle": "与顶级公司建立联系，开启您的职业生涯",
+    "cta": "浏览实习",
+    "secondary_cta": "发布实习"
+  },
+  "internship": {
+    "apply": "立即申请",
+    "save": "收藏",
+    "saved": "已收藏",
+    "location": "地点",
+    "duration": "时长",
+    "stipend": "津贴",
+    "skills": "技能",
+    "description": "描述",
+    "remote": "远程",
+    "onsite": "现场",
+    "hybrid": "混合",
+    "no_results": "未找到实习机会。",
+    "filters": "筛选",
+    "type": "类型"
+  },
+  "auth": {
+    "login": "登录",
+    "register": "创建账号",
+    "email": "电子邮件",
+    "password": "密码",
+    "confirm_password": "确认密码",
+    "forgot_password": "忘记密码？",
+    "no_account": "没有账号？",
+    "have_account": "已有账号？",
+    "sign_up": "注册",
+    "sign_in": "登录",
+    "name": "全名"
+  },
+  "forms": {
+    "required": "此字段为必填项",
+    "submit": "提交",
+    "search": "搜索",
+    "search_placeholder": "搜索实习、公司...",
+    "optional": "可选"
+  },
+  "otp": {
+    "title": "验证您的邮箱",
+    "subtitle": "6位验证码已发送至 {{email}}",
+    "label": "输入OTP验证码",
+    "placeholder": "6位验证码",
+    "verify": "验证并切换至法语",
+    "resend": "重新发送",
+    "resend_timer": "{{n}}秒后重新发送",
+    "success": "法语已激活！",
+    "error_invalid": "OTP无效，请重试。",
+    "error_expired": "OTP已过期，请重新申请。",
+    "error_attempts": "尝试次数过多，请重新获取。",
+    "cancel": "取消",
+    "security_note": "出于安全原因，切换至法语需要邮箱验证。"
+  },
+  "alerts": {
+    "language_saved": "语言偏好已保存。",
+    "profile_updated": "资料已更新。",
+    "login_success": "欢迎回来！",
+    "logout_success": "已退出登录。",
+    "error": "出现错误。"
+  },
+  "footer": {
+    "about": "关于我们",
+    "contact": "联系",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "copyright": "© {{year}} InternHub. 版权所有。"
+  },
+  "dashboard": {
+    "welcome": "欢迎，{{name}}！",
+    "recommended": "为您推荐",
+    "view_all": "查看全部"
+  },
+  "status": {
+    "loading": "加载中...",
+    "saving": "保存中...",
+    "sending": "发送中...",
+    "verifying": "验证中..."
+  }
+}

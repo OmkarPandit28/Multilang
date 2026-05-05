@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "home": "Início",
+    "internships": "Estágios",
+    "profile": "Perfil",
+    "login": "Entrar",
+    "register": "Registrar",
+    "logout": "Sair",
+    "language": "Idioma"
+  },
+  "hero": {
+    "title": "Encontre Seu Estágio Perfeito",
+    "subtitle": "Conecte-se com as melhores empresas e impulsione sua carreira",
+    "cta": "Ver Estágios",
+    "secondary_cta": "Publicar Estágio"
+  },
+  "internship": {
+    "apply": "Candidatar-se",
+    "save": "Salvar",
+    "saved": "Salvo",
+    "location": "Localização",
+    "duration": "Duração",
+    "stipend": "Bolsa",
+    "skills": "Habilidades",
+    "description": "Descrição",
+    "remote": "Remoto",
+    "onsite": "Presencial",
+    "hybrid": "Híbrido",
+    "no_results": "Nenhum estágio encontrado.",
+    "filters": "Filtros",
+    "type": "Tipo"
+  },
+  "auth": {
+    "login": "Entrar",
+    "register": "Criar Conta",
+    "email": "Email",
+    "password": "Senha",
+    "confirm_password": "Confirmar Senha",
+    "forgot_password": "Esqueceu a senha?",
+    "no_account": "Não tem conta?",
+    "have_account": "Já tem conta?",
+    "sign_up": "Cadastre-se",
+    "sign_in": "Entre",
+    "name": "Nome Completo"
+  },
+  "forms": {
+    "required": "Este campo é obrigatório",
+    "submit": "Enviar",
+    "search": "Buscar",
+    "search_placeholder": "Buscar estágios, empresas...",
+    "optional": "Opcional"
+  },
+  "otp": {
+    "title": "Verifique Seu Email",
+    "subtitle": "Um código de 6 dígitos foi enviado para {{email}}",
+    "label": "Digite o Código OTP",
+    "placeholder": "Código de 6 dígitos",
+    "verify": "Verificar e Mudar para Francês",
+    "resend": "Reenviar Código",
+    "resend_timer": "Reenviar em {{n}}s",
+    "success": "Idioma francês ativado!",
+    "error_invalid": "OTP inválido. Tente novamente.",
+    "error_expired": "OTP expirado. Solicite um novo.",
+    "error_attempts": "Muitas tentativas. Solicite novo OTP.",
+    "cancel": "Cancelar",
+    "security_note": "O francês requer verificação de email por segurança."
+  },
+  "alerts": {
+    "language_saved": "Preferência de idioma salva.",
+    "profile_updated": "Perfil atualizado.",
+    "login_success": "Bem-vindo de volta!",
+    "logout_success": "Saída realizada.",
+    "error": "Algo deu errado."
+  },
+  "footer": {
+    "about": "Sobre Nós",
+    "contact": "Contato",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos de Serviço",
+    "copyright": "© {{year}} InternHub. Todos os direitos reservados."
+  },
+  "dashboard": {
+    "welcome": "Bem-vindo, {{name}}!",
+    "recommended": "Recomendado Para Você",
+    "view_all": "Ver Tudo"
+  },
+  "status": {
+    "loading": "Carregando...",
+    "saving": "Salvando...",
+    "sending": "Enviando...",
+    "verifying": "Verificando..."
+  }
+}

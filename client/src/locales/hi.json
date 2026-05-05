@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "home": "होम",
+    "internships": "इंटर्नशिप",
+    "profile": "प्रोफ़ाइल",
+    "login": "लॉग इन",
+    "register": "रजिस्टर",
+    "logout": "लॉग आउट",
+    "language": "भाषा"
+  },
+  "hero": {
+    "title": "अपनी परफेक्ट इंटर्नशिप खोजें",
+    "subtitle": "शीर्ष कंपनियों से जुड़ें और अपना करियर शुरू करें",
+    "cta": "इंटर्नशिप देखें",
+    "secondary_cta": "इंटर्नशिप पोस्ट करें"
+  },
+  "internship": {
+    "apply": "अभी आवेदन करें",
+    "save": "सेव करें",
+    "saved": "सेव किया",
+    "location": "स्थान",
+    "duration": "अवधि",
+    "stipend": "वजीफा",
+    "skills": "कौशल",
+    "description": "विवरण",
+    "remote": "रिमोट",
+    "onsite": "ऑन-साइट",
+    "hybrid": "हाइब्रिड",
+    "no_results": "कोई इंटर्नशिप नहीं मिली।",
+    "filters": "फिल्टर",
+    "type": "प्रकार"
+  },
+  "auth": {
+    "login": "लॉग इन",
+    "register": "खाता बनाएं",
+    "email": "ईमेल पता",
+    "password": "पासवर्ड",
+    "confirm_password": "पासवर्ड की पुष्टि करें",
+    "forgot_password": "पासवर्ड भूल गए?",
+    "no_account": "खाता नहीं है?",
+    "have_account": "पहले से खाता है?",
+    "sign_up": "साइन अप",
+    "sign_in": "साइन इन",
+    "name": "पूरा नाम"
+  },
+  "forms": {
+    "required": "यह फ़ील्ड आवश्यक है",
+    "submit": "सबमिट करें",
+    "search": "खोजें",
+    "search_placeholder": "इंटर्नशिप, कंपनियां खोजें...",
+    "optional": "वैकल्पिक"
+  },
+  "otp": {
+    "title": "अपना ईमेल सत्यापित करें",
+    "subtitle": "{{email}} पर 6 अंकों का कोड भेजा गया",
+    "label": "OTP कोड दर्ज करें",
+    "placeholder": "6 अंकों का कोड",
+    "verify": "सत्यापित करें और फ्रेंच में बदलें",
+    "resend": "कोड दोबारा भेजें",
+    "resend_timer": "{{n}}s में दोबारा भेजें",
+    "success": "फ्रेंच भाषा सक्रिय हुई!",
+    "error_invalid": "अमान्य OTP। पुनः प्रयास करें।",
+    "error_expired": "OTP समाप्त। नया अनुरोध करें।",
+    "error_attempts": "बहुत अधिक प्रयास। नया OTP अनुरोध करें।",
+    "cancel": "रद्द करें",
+    "security_note": "सुरक्षा के लिए फ्रेंच के लिए ईमेल सत्यापन आवश्यक है।"
+  },
+  "alerts": {
+    "language_saved": "भाषा प्राथमिकता सेव की गई।",
+    "profile_updated": "प्रोफ़ाइल अपडेट हुई।",
+    "login_success": "वापस स्वागत है!",
+    "logout_success": "लॉग आउट हुए।",
+    "error": "कुछ गलत हुआ।"
+  },
+  "footer": {
+    "about": "हमारे बारे में",
+    "contact": "संपर्क",
+    "privacy": "गोपनीयता नीति",
+    "terms": "सेवा की शर्तें",
+    "copyright": "© {{year}} InternHub. सर्वाधिकार सुरक्षित।"
+  },
+  "dashboard": {
+    "welcome": "स्वागत है, {{name}}!",
+    "recommended": "आपके लिए अनुशंसित",
+    "view_all": "सभी देखें"
+  },
+  "status": {
+    "loading": "लोड हो रहा है...",
+    "saving": "सेव हो रहा है...",
+    "sending": "भेजा जा रहा है...",
+    "verifying": "सत्यापित हो रहा है..."
+  }
+}

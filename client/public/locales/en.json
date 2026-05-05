@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "home": "Home",
+    "internships": "Internships",
+    "profile": "Profile",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "language": "Language"
+  },
+  "hero": {
+    "title": "Find Your Perfect Internship",
+    "subtitle": "Connect with top companies and launch your career today",
+    "cta": "Browse Internships",
+    "secondary_cta": "Post an Internship"
+  },
+  "internship": {
+    "apply": "Apply Now",
+    "save": "Save",
+    "saved": "Saved",
+    "location": "Location",
+    "duration": "Duration",
+    "stipend": "Stipend",
+    "skills": "Skills",
+    "description": "Description",
+    "remote": "Remote",
+    "onsite": "On-site",
+    "hybrid": "Hybrid",
+    "no_results": "No internships found.",
+    "filters": "Filters",
+    "type": "Type"
+  },
+  "auth": {
+    "login": "Log In",
+    "register": "Create Account",
+    "email": "Email Address",
+    "password": "Password",
+    "confirm_password": "Confirm Password",
+    "forgot_password": "Forgot password?",
+    "no_account": "Don't have an account?",
+    "have_account": "Already have an account?",
+    "sign_up": "Sign up",
+    "sign_in": "Sign in",
+    "name": "Full Name"
+  },
+  "forms": {
+    "required": "This field is required",
+    "submit": "Submit",
+    "search": "Search",
+    "search_placeholder": "Search internships, companies...",
+    "optional": "Optional"
+  },
+  "otp": {
+    "title": "Verify Your Email",
+    "subtitle": "A 6-digit code was sent to {{email}}",
+    "label": "Enter OTP Code",
+    "placeholder": "Enter 6-digit code",
+    "verify": "Verify & Switch to French",
+    "resend": "Resend Code",
+    "resend_timer": "Resend in {{n}}s",
+    "success": "French language activated!",
+    "error_invalid": "Invalid OTP. Please try again.",
+    "error_expired": "OTP expired. Request a new one.",
+    "error_attempts": "Too many attempts. Request a new OTP.",
+    "cancel": "Cancel",
+    "security_note": "French requires email verification for security."
+  },
+  "alerts": {
+    "language_saved": "Language preference saved.",
+    "profile_updated": "Profile updated.",
+    "login_success": "Welcome back!",
+    "logout_success": "Logged out.",
+    "error": "Something went wrong."
+  },
+  "footer": {
+    "about": "About Us",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© {{year}} InternHub. All rights reserved."
+  },
+  "dashboard": {
+    "welcome": "Welcome, {{name}}!",
+    "recommended": "Recommended For You",
+    "view_all": "View All"
+  },
+  "status": {
+    "loading": "Loading...",
+    "saving": "Saving...",
+    "sending": "Sending...",
+    "verifying": "Verifying..."
+  }
+}

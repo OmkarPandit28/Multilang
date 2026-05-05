@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "internships": "Stages",
+    "profile": "Profil",
+    "login": "Se connecter",
+    "register": "S'inscrire",
+    "logout": "Se déconnecter",
+    "language": "Langue"
+  },
+  "hero": {
+    "title": "Trouvez Votre Stage Idéal",
+    "subtitle": "Connectez-vous avec les meilleures entreprises et lancez votre carrière",
+    "cta": "Voir les stages",
+    "secondary_cta": "Publier un stage"
+  },
+  "internship": {
+    "apply": "Postuler",
+    "save": "Sauvegarder",
+    "saved": "Sauvegardé",
+    "location": "Lieu",
+    "duration": "Durée",
+    "stipend": "Indemnité",
+    "skills": "Compétences",
+    "description": "Description",
+    "remote": "Télétravail",
+    "onsite": "Sur site",
+    "hybrid": "Hybride",
+    "no_results": "Aucun stage trouvé.",
+    "filters": "Filtres",
+    "type": "Type"
+  },
+  "auth": {
+    "login": "Se connecter",
+    "register": "Créer un compte",
+    "email": "Adresse email",
+    "password": "Mot de passe",
+    "confirm_password": "Confirmer le mot de passe",
+    "forgot_password": "Mot de passe oublié ?",
+    "no_account": "Pas de compte ?",
+    "have_account": "Déjà un compte ?",
+    "sign_up": "S'inscrire",
+    "sign_in": "Se connecter",
+    "name": "Nom complet"
+  },
+  "forms": {
+    "required": "Ce champ est obligatoire",
+    "submit": "Soumettre",
+    "search": "Rechercher",
+    "search_placeholder": "Rechercher stages, entreprises...",
+    "optional": "Facultatif"
+  },
+  "otp": {
+    "title": "Vérifiez votre email",
+    "subtitle": "Un code à 6 chiffres a été envoyé à {{email}}",
+    "label": "Entrez le code OTP",
+    "placeholder": "Code à 6 chiffres",
+    "verify": "Vérifier et passer au français",
+    "resend": "Renvoyer le code",
+    "resend_timer": "Renvoyer dans {{n}}s",
+    "success": "Langue française activée !",
+    "error_invalid": "OTP invalide. Veuillez réessayer.",
+    "error_expired": "OTP expiré. Demandez-en un nouveau.",
+    "error_attempts": "Trop de tentatives. Demandez un nouvel OTP.",
+    "cancel": "Annuler",
+    "security_note": "Le français nécessite une vérification email pour la sécurité."
+  },
+  "alerts": {
+    "language_saved": "Préférence de langue enregistrée.",
+    "profile_updated": "Profil mis à jour.",
+    "login_success": "Bon retour !",
+    "logout_success": "Déconnexion réussie.",
+    "error": "Une erreur s'est produite."
+  },
+  "footer": {
+    "about": "À propos",
+    "contact": "Contact",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "copyright": "© {{year}} InternHub. Tous droits réservés."
+  },
+  "dashboard": {
+    "welcome": "Bienvenue, {{name}} !",
+    "recommended": "Recommandé pour vous",
+    "view_all": "Tout voir"
+  },
+  "status": {
+    "loading": "Chargement...",
+    "saving": "Enregistrement...",
+    "sending": "Envoi...",
+    "verifying": "Vérification..."
+  }
+}
